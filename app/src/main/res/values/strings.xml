@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">FarmaRegistro</string>
+    <string name="welcome_title">FarmaRegistro</string>
+    <string name="app_description">La mejor solución para el sector farmacéutico. Gestione sus registros de manera eficiente y segura debido a la alta demanda actual.</string>
+    <string name="btn_enter">Ingresar al Formulario</string>
+    <string name="form_title">Formulario de Inscripción</string>
+    <string name="label_name">Nombre Completo:</string>
+    <string name="hint_name">Ingrese su nombre</string>
+    <string name="label_email">Correo Electrónico:</string>
+    <string name="hint_email">correo@ejemplo.com</string>
+    <string name="label_service">Tipo de servicio:</string>
+    <string name="service_home">Entrega a domicilio</string>
+    <string name="service_store">Recogida en tienda</string>
+    <string name="terms_accept">Acepto términos y condiciones</string>
+    <string name="btn_submit">Enviar Inscripción</string>
+    <string name="btn_exit">Salir</string>
+    <string name="summary_title">Resumen de Inscripción</string>
+    <string name="summary_name">Nombre: %1$s</string>
+    <string name="summary_email">Correo: %1$s</string>
+    <string name="summary_service">Servicio: %1$s</string>
+    <string name="summary_terms">Términos Aceptados</string>
+    <string name="btn_back">Volver al Inicio</string>
+    <string name="error_name">Por favor ingrese su nombre</string>
+    <string name="error_email">Por favor ingrese su correo</string>
+    <string name="error_service">Seleccione un tipo de servicio</string>
+    <string name="error_terms">Debe aceptar los términos</string>
+</resources>
